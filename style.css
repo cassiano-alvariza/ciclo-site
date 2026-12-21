@@ -1,0 +1,25 @@
+:root { --bg:#09080A; --card:#141214; --border:#26222A; --text:#F4F1F3; --soft:#D9D6DB; --muted:#A8A0AA; --silver:#D6D8DE; --wine:#E2798C; --hair:rgba(214,216,222,.16); }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; color: var(--soft); font: 16px/1.65 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--silver); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 22px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 28px; border-bottom: 1px solid var(--hair); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--silver); letter-spacing: .3em; font: 18px "Source Serif 4", Georgia, serif; }
+nav a { margin-left: 18px; color: var(--muted); text-decoration: none; font: 12px "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+nav a:hover, nav a[aria-current] { color: var(--text); }
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; font-weight: 400; color: var(--text); line-height: 1.2; }
+h1 { font-size: clamp(34px, 6vw, 52px); margin: 48px 0 12px; background: linear-gradient(#fff, #C9CCD3 55%, #8F939E); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { font-size: 26px; margin: 44px 0 10px; }
+h3 { font-size: 19px; margin: 26px 0 6px; }
+.lead { font-size: 19px; color: var(--soft); max-width: 600px; }
+.label { font: 11px "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 18px; }
+.card { background: linear-gradient(#141214, #0E0C0E); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+.card h3 { margin-top: 6px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+ul { padding-left: 20px; } li { margin: 4px 0; }
+.note { border-left: 2px solid var(--wine); padding: 4px 0 4px 14px; color: var(--soft); }
+.todo { background: rgba(226,121,140,.14); color: var(--wine); padding: 0 4px; border-radius: 4px; }
+footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--hair); color: var(--muted); font-size: 13px; }
+footer a { color: var(--muted); margin-right: 16px; }
