@@ -13,19 +13,19 @@
 <body>
 <div class="wrap">
 <header>
-  <a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#C9CCD3"/><stop offset="1" stop-color="#8F939E"/></linearGradient></defs><circle cx="32" cy="32" r="30.5" fill="none" stroke="#D6D8DE" stroke-opacity=".5" stroke-width="1.5"/><path d="M32 3 L36.2 27.8 L53 32 L36.2 36.2 L32 61 L27.8 36.2 L11 32 L27.8 27.8 Z" fill="url(#s)"/><circle cx="32" cy="32" r="2.6" fill="#09080A"/></svg> CICLO</a>
+  <a class="brand" href="index.html"><img src="logo.png" width="26" height="26" alt=""> CICLO</a>
   <nav><a href="index.html">Início</a><a href="privacidade.html" aria-current="page">Privacidade</a><a href="termos.html">Termos</a></nav>
 </header>
 <main>
   <h1>Política de privacidade</h1>
-  <p class="label">Última atualização: 20 de dezembro de 2026</p>
+  <p class="label">Última atualização: 21 de dezembro de 2026</p>
 
   <p>Esta política explica quais dados o aplicativo Ciclo coleta, para que usa, com quem compartilha e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
   <p>Controlador dos dados: Cassiano Alvariza. Contato e encarregado de dados: <a href="mailto:orgciclo@gmail.com">orgciclo@gmail.com</a>.</p>
 
   <h2>1. Dados que coletamos</h2>
   <h3>Conta e perfil</h3>
-  <ul><li>E-mail usado para entrar.</li><li>Meta, modalidades, dias e tempo disponíveis para treinar, equipamentos da academia.</li><li>Conversas com o coach e planos de treino gerados.</li></ul>
+  <ul><li>E-mail usado para entrar e nome.</li><li>Peso, altura e há quanto tempo você treina.</li><li>Meta, modalidades, dias e tempo disponíveis para treinar, equipamentos da academia.</li><li>Conversas com o coach e planos de treino gerados.</li></ul>
 
   <h3>Garmin Connect (quando você conecta)</h3>
   <ul>
@@ -54,13 +54,21 @@
   <p>Não vendemos seus dados, não usamos para publicidade e não treinamos modelos de inteligência artificial com eles.</p>
 
   <h2>3. Inteligência artificial</h2>
-  <p>O coach usa modelos de linguagem da Anthropic (Claude). Para responder, enviamos ao provedor um resumo do seu perfil, meta, plano e treinos recentes vindos do Garmin Connect, da COROS e de arquivos importados. O provedor processa esses dados apenas para gerar a resposta e não os usa para treinar seus modelos.</p>
+  <p>O Ciclo usa inteligência artificial em duas funções: as respostas do coach e a montagem dos planos de treino. As duas usam modelos de linguagem da Anthropic (Claude). O texto que você recebe nelas é gerado por IA, pode ter erros e não substitui avaliação médica ou profissional. Não usamos IA para tomar decisões com efeito legal sobre você.</p>
+  <h3>Só com a sua autorização</h3>
+  <p>Antes do primeiro uso, o app mostra o que será enviado e pede sua autorização explícita. Sem ela, nada é enviado à IA: o coach e os planos ficam desligados, e o resto do app funciona. Você pode retirar a autorização a qualquer momento em Configurações, na seção Inteligência artificial; a partir daí, não fazemos novos envios.</p>
+  <h3>O que é enviado</h3>
+  <ul>
+    <li><strong>Para montar o plano:</strong> peso, altura, experiência, meta, modalidades, dias e tempo disponíveis, e as adaptações para os equipamentos da sua academia.</li>
+    <li><strong>Para o coach responder:</strong> nome, peso, altura, experiência, meta, disponibilidade, plano ativo, anotações do coach, mensagens recentes da conversa, indicadores de forma e fadiga, até 10 treinos recentes e os últimos 7 registros diários de saúde (passos, frequência cardíaca de repouso, estresse, Body Battery, sono, HRV e VO2 máx).</li>
+  </ul>
+  <p>Treinos e dados de saúde vêm dos serviços que você conecta, como o Garmin Connect, e dos arquivos que você importa. Seu e-mail não é incluído nesse contexto. A Anthropic processa os dados para gerar a resposta e não os usa para treinar seus modelos.</p>
   <p class="note"><strong>Dados do Strava nunca são enviados à inteligência artificial</strong>, nem resumidos ou derivados. Eles ficam separados e só aparecem para você, nas análises por algoritmo da aba Evolução.</p>
 
   <h2>4. Com quem compartilhamos</h2>
   <ul>
     <li><strong>Supabase</strong>: hospedagem do banco de dados e do servidor.</li>
-    <li><strong>Anthropic</strong>: processamento das respostas do coach, como descrito acima.</li>
+    <li><strong>Anthropic</strong>: processamento das respostas do coach e dos planos, se você autorizar, como descrito acima.</li>
     <li><strong>Garmin, COROS e Strava</strong>: apenas para autorizar a conexão e receber os dados que você permitiu.</li>
   </ul>
   <p>Seus dados de treino e saúde são mostrados só para você. Alguns desses fornecedores ficam fora do Brasil; nesse caso, a transferência segue as garantias previstas na LGPD.</p>
@@ -73,7 +81,7 @@
   </ul>
 
   <h2>6. Seus direitos</h2>
-  <p>Você pode, a qualquer momento: confirmar se tratamos seus dados, acessá-los, corrigi-los, pedir uma cópia, pedir a exclusão, retirar o consentimento e saber com quem compartilhamos. Desconectar um serviço no app já retira o consentimento daquele serviço. Para os demais pedidos, escreva para <a href="mailto:orgciclo@gmail.com">orgciclo@gmail.com</a>; respondemos em até 15 dias e confirmamos quando a exclusão for concluída. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+  <p>Você pode, a qualquer momento: confirmar se tratamos seus dados, acessá-los, corrigi-los, pedir uma cópia, pedir a exclusão, retirar o consentimento e saber com quem compartilhamos. Desconectar um serviço no app já retira o consentimento daquele serviço, e a autorização para a IA pode ser retirada em Configurações. Para os demais pedidos, escreva para <a href="mailto:orgciclo@gmail.com">orgciclo@gmail.com</a>; respondemos em até 15 dias e confirmamos quando a exclusão for concluída. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 
   <h2>7. Segurança</h2>
   <p>Os dados trafegam com criptografia (HTTPS). No banco, cada pessoa só tem acesso aos próprios dados. As chaves de acesso aos serviços conectados ficam só no servidor, nunca no aparelho.</p>
