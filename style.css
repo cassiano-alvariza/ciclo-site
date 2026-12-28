@@ -21,5 +21,16 @@ h3 { font-size: 19px; margin: 26px 0 6px; }
 ul { padding-left: 20px; } li { margin: 4px 0; }
 .note { border-left: 2px solid var(--wine); padding: 4px 0 4px 14px; color: var(--soft); }
 .todo { background: rgba(226,121,140,.14); color: var(--wine); padding: 0 4px; border-radius: 4px; }
+.signup { margin-top: 16px; background: linear-gradient(#141214, #0E0C0E); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+.signup-row { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.signup input { flex: 1 1 220px; min-height: 46px; padding: 0 14px; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 12px; font: 16px "Inter", system-ui, sans-serif; }
+.signup input:focus { outline: 2px solid var(--silver); outline-offset: 1px; }
+.signup button { min-height: 46px; padding: 0 22px; border: 0; border-radius: 12px; background: var(--silver); color: var(--bg); font: 500 15px "Inter", system-ui, sans-serif; cursor: pointer; }
+.signup button:hover { background: #fff; }
+.signup button:disabled { opacity: .6; cursor: default; }
+.signup-status { margin: 10px 0 0; color: var(--text); font-size: 15px; min-height: 1.2em; }
+.signup-status:empty { display: none; }
+.signup-fine { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
+.signup-fine a { color: var(--muted); }
 footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--hair); color: var(--muted); font-size: 13px; }
 footer a { color: var(--muted); margin-right: 16px; }
