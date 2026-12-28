@@ -1,8 +1,8 @@
 // "Avise-me quando chegar no Android": grava o e-mail na tabela android_waitlist do Supabase.
-// A chave anon é pública (é a mesma que vai dentro do app); a tabela só aceita inserir.
+// A chave publishable é pública (é a mesma que vai dentro do app); a tabela só aceita inserir.
 // Enquanto as duas linhas abaixo estiverem vazias, o botão abre um e-mail pronto.
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
+const SUPABASE_URL = "https://fslmpnsclfxbmojskorl.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_-C_tCHfwF-lmSRvpPFzxgg_ihWZUVCG";
 const CONTATO = "cassianoalvariza@ciclotraining.com.br";
 
 const form = document.getElementById("android-form");
@@ -26,7 +26,6 @@ form.addEventListener("submit", async (event) => {
       method: "POST",
       headers: {
         apikey: SUPABASE_ANON_KEY,
-        Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
         "Content-Type": "application/json",
         Prefer: "return=minimal",
       },
