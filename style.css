@@ -22,6 +22,10 @@ ul { padding-left: 20px; } li { margin: 4px 0; }
 .note { border-left: 2px solid var(--wine); padding: 4px 0 4px 14px; color: var(--soft); }
 .todo { background: rgba(226,121,140,.14); color: var(--wine); padding: 0 4px; border-radius: 4px; }
 .signup { margin-top: 16px; background: linear-gradient(#141214, #0E0C0E); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+.signup-platform { border: 0; padding: 0; margin: 0 0 14px; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+.signup-platform legend { margin-bottom: 8px; width: 100%; }
+.signup-platform label { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 15px; cursor: pointer; }
+.signup-platform input { accent-color: var(--silver); width: 18px; height: 18px; }
 .signup-row { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
 .signup input { flex: 1 1 220px; min-height: 46px; padding: 0 14px; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 12px; font: 16px "Inter", system-ui, sans-serif; }
 .signup input:focus { outline: 2px solid var(--silver); outline-offset: 1px; }
