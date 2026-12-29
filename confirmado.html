@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>E-mail confirmado · Ciclo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Inter:wght@400;500&family=Source+Serif+4:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.png">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="index.html"><img src="logo.png" width="26" height="26" alt=""> CICLO</a>
+</header>
+<main>
+  <div id="ok">
+    <p class="label">Conta confirmada</p>
+    <h1>Tudo certo.</h1>
+    <p>Seu e-mail foi confirmado. Volte para o app do Ciclo e entre com o seu e-mail e a senha que você criou.</p>
+  </div>
+  <div id="erro" hidden>
+    <p class="label">Link inválido</p>
+    <h1>Esse link expirou.</h1>
+    <p>Os links de confirmação valem por pouco tempo e só funcionam uma vez. Se você já confirmou antes, é só entrar no app. Se não, abra o app e crie a conta de novo com o mesmo e-mail para receber um link novo.</p>
+  </div>
+</main>
+<footer>
+  <a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a><a href="mailto:cassianoalvariza@ciclotraining.com.br">Contato</a>
+  <p>© 2026 Ciclo.</p>
+</footer>
+</div>
+<script>
+  // O Supabase volta para cá com o resultado depois do "#". Não usamos os tokens: só mostramos o resultado e limpamos o endereço.
+  var h = new URLSearchParams(location.hash.slice(1));
+  if (h.get("error") || h.get("error_code")) {
+    document.getElementById("ok").hidden = true;
+    document.getElementById("erro").hidden = false;
+  }
+  if (location.hash) history.replaceState(null, "", location.pathname);
+</script>
+</body>
+</html>
